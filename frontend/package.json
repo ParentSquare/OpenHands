@@ -150,8 +150,8 @@
   "overrides": {
     "dompurify": "3.4.17",
     "esbuild": "0.28.1",
-    "minimatch@10": "11.0.1",
-    "minimatch@9": "11.0.1",
+    "minimatch@10": "11.0.10",
+    "minimatch@9": "11.0.10",
     "nanoid": "3.3.18",
     "postcss-selector-parser@6": "6.1.6",
     "qs": "6.16.1",
